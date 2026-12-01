@@ -24,6 +24,6 @@ describe("user functions", () => {
                 email: undefined,
                 name: "userOne",
             })
-        ).toThrow(ERROR_MESSAGES.emailErr);
+        ).toThrow(ERROR_MESSAGES.emailError);
     });
 });
